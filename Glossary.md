@@ -3,7 +3,14 @@ A ref to a leaf commit.  It implies all the other commits reachable from its lea
 Because this is all a branch is, you can create them instantly in Git.  You are encouraged to do so.
 
 #####commit
-A snapshot/revision of your working tree at some point in time.  Also has a ref to its previous commit(s), author, committer, time authored, time committed.  The previous commit(s) are parent commits.  Typically, there is only one parent commit.  Whatever HEAD points to at time of commit general becomes the parent of the new commit.  The new commit is created from whatever is in the stage.
+A commit consists of
+* A snapshot/revision of your working tree at some point in time.  I.e., a tree object.  
+* Ref(s) to its parent commit(s).
+* Author; date authored.
+* Committer; date committed time authored.
+* A commit message.
+
+The parent commit(s) are previous commits in time.  Typically, there is only one parent commit.  Whatever HEAD points to at time of commit general becomes the parent of the new commit.  The new commit is created from whatever is in the stage.
 
 #####dangling commit
 A commit that is no longer reachable on any branch.  Git's garbage collection will automatically delete these eventually, so be careful if you create one.
