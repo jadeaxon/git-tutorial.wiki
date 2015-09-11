@@ -40,7 +40,7 @@ An object in Git's database representing the state of a directory.  Well, really
 
 #####blob
 Essentially a file in Git's database.  The name comes from the term "Binary Large OBject" used in databases.
-These are the leaves in Git's trees.
+These are the leaves in Git's trees.  That is, blobs are stored in trees like files are stored in directories.
 
 #####working directory
 Same as working tree.
