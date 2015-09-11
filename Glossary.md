@@ -35,6 +35,13 @@ The staging area, aka index.  The place where a commit is composed before it is 
 #####tag
 Like a branch, it is a named commit ref.  Unlike a branch, it does not move as new commits are made.  An annotated tag is a tag with bonus info in it.
 
+#####tree object
+An object in Git's database representing the state of a directory.  Well, really it's just one node of a tree, but it implies all the stuff it is indirectly attached to.
+
+#####blob
+Essentially a file in Git's database.  The name comes from the term "Binary Large OBject" used in databases.
+These are the leaves in Git's trees.
+
 #####working directory
 Same as working tree.
 
