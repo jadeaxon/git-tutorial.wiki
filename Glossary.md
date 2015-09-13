@@ -30,6 +30,9 @@ A commit with multiple parent commits.  It is the result of doing a recursive me
 #####master
 Typically the initial branch in a repo.  Generally only solid release-worthy code should be merged with `master`.  Work in progress should go on a topic branch that is then merged with the `develop` branch which then becomes a `release` branch which is then merged with `master` after extensive testing.
 
+#####octopus merge
+A merge of more than two branches.  Results in a merge commit with 3+ parent commits.  Rarely done.
+
 #####repo
 A collection of commits, references to commits, and references to remote repos.  It is actually the `.git` subfolder of your working directory.
 
